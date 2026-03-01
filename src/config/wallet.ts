@@ -30,9 +30,9 @@ createWeb3Modal({
   projectId,
   enableAnalytics: true, // Optional - defaults to your Cloud configuration
   enableOnramp: false,
-  themeMode: 'dark',
+  themeMode: 'light',
   themeVariables: {
     '--w3m-accent': '#3671E2',
-    '--w3m-color-mix': '#1B1F27',
+    '--w3m-color-mix': '#FFFFFF',
   }
 })

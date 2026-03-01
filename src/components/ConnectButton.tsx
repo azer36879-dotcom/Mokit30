@@ -21,10 +21,10 @@ export function ConnectButton() {
           <CardDescription className="text-center text-neutral-500">Your wallet is now securely connected.</CardDescription>
         </CardHeader>
         <CardContent className="flex flex-col items-center gap-6">
-          <div className="flex flex-col items-center gap-2 rounded-lg bg-background p-4 w-full">
-            <p className="text-sm text-muted-foreground">Address</p>
-            <p className="font-mono text-lg font-bold text-accent">{formatAddress(address)}</p>
-            {chain && <p className="text-xs text-muted-foreground">Network: {chain.name}</p>}
+          <div className="flex flex-col items-center gap-2 rounded-lg bg-gray-100 p-4 w-full">
+            <p className="text-sm text-gray-600">Address</p>
+            <p className="font-mono text-lg font-bold text-blue-600">{formatAddress(address)}</p>
+            {chain && <p className="text-xs text-gray-500">Network: {chain.name}</p>}
           </div>
           <Button 
             onClick={() => disconnect()} 
