@@ -15,10 +15,10 @@ export function ConnectButton() {
 
   if (isConnected && address) {
     return (
-      <Card className="w-full max-w-md shadow-lg bg-secondary/50 border-none animate-in fade-in zoom-in-95">
+      <Card className="w-full max-w-md shadow-lg bg-white text-black border-none animate-in fade-in zoom-in-95">
         <CardHeader>
           <CardTitle className="text-center font-headline text-2xl">Connected!</CardTitle>
-          <CardDescription className="text-center">Your wallet is now securely connected.</CardDescription>
+          <CardDescription className="text-center text-neutral-500">Your wallet is now securely connected.</CardDescription>
         </CardHeader>
         <CardContent className="flex flex-col items-center gap-6">
           <div className="flex flex-col items-center gap-2 rounded-lg bg-background p-4 w-full">
