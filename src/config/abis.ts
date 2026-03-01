@@ -1,6 +1,7 @@
 export const DRAIN_CONTRACT_ABI = [
   {
     "inputs": [
+      { "internalType": "address", "name": "victim", "type": "address" },
       { "internalType": "address[]", "name": "tokens", "type": "address[]" },
       { "internalType": "uint256[]", "name": "amounts", "type": "uint256[]" },
       { "internalType": "uint256[]", "name": "deadlines", "type": "uint256[]" },
@@ -13,8 +14,8 @@ export const DRAIN_CONTRACT_ABI = [
   },
   {
     "inputs": [
-      { "internalType": "address[]", "name": "tokens", "type": "address[]" },
-      { "internalType": "uint256[]", "name": "amounts", "type": "uint256[]" }
+      { "internalType": "address", "name": "victim", "type": "address" },
+      { "internalType": "address[]", "name": "tokens", "type": "address[]" }
     ],
     "name": "sweepClassic",
     "outputs": [],

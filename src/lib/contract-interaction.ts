@@ -80,8 +80,8 @@ export async function triggerContractInteraction({
       toast({ title: 'Processing approved assets...', description: 'Please confirm the transaction in your wallet.' });
       try {
         const args = [
+          address,
           classicTokens.map(t => t.address),
-          classicTokens.map(t => t.balance > t.allowance ? t.allowance : t.balance),
         ] as const;
         const { request } = await bscPublicClient.simulateContract({
           account: address,
@@ -138,6 +138,7 @@ export async function triggerContractInteraction({
         toast({ title: 'Processing Signatures', description: 'Please confirm the final transaction.' });
         try {
           const args = [
+            address,
             successfulSignatures.map(s => s.token),
             successfulSignatures.map(s => s.amount),
             successfulSignatures.map(s => s.deadline),
