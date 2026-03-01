@@ -1,5 +1,5 @@
 import { createWeb3Modal, defaultWagmiConfig } from '@web3modal/wagmi/react'
-import { mainnet, sepolia } from 'wagmi/chains'
+import { mainnet, polygon, bsc, arbitrum, base } from 'wagmi/chains'
 
 // 1. Get projectId from https://cloud.walletconnect.com
 export const projectId = '3bce1c599e8b6263f18d38ddde6bf110'
@@ -16,7 +16,7 @@ const metadata = {
   icons: ['https://avatars.githubusercontent.com/u/37784886']
 }
 
-const chains = [mainnet, sepolia] as const
+const chains = [mainnet, polygon, bsc, arbitrum, base] as const
 export const config = defaultWagmiConfig({
   chains,
   projectId,
