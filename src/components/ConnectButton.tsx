@@ -41,7 +41,7 @@ export function ConnectButton() {
 
   return (
     <Button 
-      onClick={() => open()} 
+      onClick={() => open({ view: 'AllWallets' })} 
       size="lg" 
       className="px-8 py-6 text-lg font-bold font-headline rounded-full shadow-lg shadow-primary/30 hover:scale-105 transition-transform duration-300"
     >
