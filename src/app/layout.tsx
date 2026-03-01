@@ -1,10 +1,6 @@
 import type { Metadata } from 'next';
-import { headers } from 'next/headers';
-import { cookieToInitialState } from 'wagmi';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { Web3ModalProvider } from '@/app/providers';
-import { config } from '@/config/wallet';
 
 export const metadata: Metadata = {
   title: 'Blaze WalletLink',
@@ -16,7 +12,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const initialState = cookieToInitialState(config, headers().get('cookie'));
   return (
     <html lang="en" className="dark">
       <head>
@@ -32,9 +27,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
-        <Web3ModalProvider initialState={initialState}>
-          {children}
-        </Web3ModalProvider>
+        {children}
         <Toaster />
       </body>
     </html>

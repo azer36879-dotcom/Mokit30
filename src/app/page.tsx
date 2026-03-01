@@ -1,4 +1,4 @@
-import { ConnectButton } from '@/components/ConnectButton';
+import { LazyConnect } from '@/components/LazyConnect';
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
           The fastest way to connect your Web3 wallet.
         </p>
       </div>
-      <ConnectButton />
+      <LazyConnect />
     </main>
   );
 }

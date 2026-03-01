@@ -21,7 +21,7 @@ export const config = defaultWagmiConfig({
   chains,
   projectId,
   metadata,
-  ssr: true, // Important for Next.js App Router
+  ssr: false, // Set to false for client-side rendering and lazy loading
 })
 
 // 3. Create modal
